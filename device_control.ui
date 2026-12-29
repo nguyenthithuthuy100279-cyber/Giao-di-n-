@@ -1,0 +1,1108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1120</width>
+    <height>680</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1120</width>
+    <height>680</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1120</width>
+    <height>680</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #F3F4F6;
+}
+QFrame#frame_header,
+QFrame#frame_dev1,
+QFrame#frame_dev2,
+QFrame#frame_dev3,
+QFrame#frame_dev4,
+QFrame#frame_temp,
+QFrame#frame_chart,
+QFrame#frame_footer {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+}
+QPushButton {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+    font-weight: bold;
+    border-radius: 5px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="frame_header">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>12</y>
+      <width>1088</width>
+      <height>86</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_logo">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>6</y>
+       <width>74</width>
+       <height>74</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/myimage/images/logo_hcmute.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_school">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>9</y>
+       <width>560</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>11</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT TP.HCM</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_faculty">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>33</y>
+       <width>560</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>KHOA ĐIỆN - ĐIỆN TỬ</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_course">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>55</y>
+       <width>560</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>CƠ SỞ VÀ ỨNG DỤNG IOT</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_student_name">
+     <property name="geometry">
+      <rect>
+       <x>845</x>
+       <y>20</y>
+       <width>225</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>LÊ NGUYỄN MINH HÙNG</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_student_id">
+     <property name="geometry">
+      <rect>
+       <x>845</x>
+       <y>44</y>
+       <width>225</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>MSSV: 24119141</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_dev1">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>110</y>
+      <width>348</width>
+      <height>238</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_name_1">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>320</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Thiết bị 1: Đèn phòng khách</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_img_1">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>56</y>
+       <width>130</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/myimage/images/lamp_off.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_status_1">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>70</y>
+       <width>176</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #DC2626;</string>
+     </property>
+     <property name="text">
+      <string>Trạng thái: TẮT</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_on_1">
+     <property name="geometry">
+      <rect>
+       <x>162</x>
+       <y>114</y>
+       <width>78</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #16A34A; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #15803D; }
+QPushButton:pressed { background-color: #166534; }</string>
+     </property>
+     <property name="text">
+      <string>ON</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_off_1">
+     <property name="geometry">
+      <rect>
+       <x>252</x>
+       <y>114</y>
+       <width>78</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #DC2626; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #B91C1C; }
+QPushButton:pressed { background-color: #991B1B; }</string>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_dev2">
+    <property name="geometry">
+     <rect>
+      <x>376</x>
+      <y>110</y>
+      <width>348</width>
+      <height>238</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_name_2">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>320</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Thiết bị 2: Quạt máy</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_img_2">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>56</y>
+       <width>130</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/myimage/images/fan_off.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_status_2">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>52</y>
+       <width>176</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #DC2626;</string>
+     </property>
+     <property name="text">
+      <string>Trạng thái: TẮT</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_fan_level">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>82</y>
+       <width>176</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>9</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #374151;</string>
+     </property>
+     <property name="text">
+      <string>Mức gió: 0</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_fan_0">
+     <property name="geometry">
+      <rect>
+       <x>156</x>
+       <y>120</y>
+       <width>40</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #DC2626; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #B91C1C; }</string>
+     </property>
+     <property name="text">
+      <string>0</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_fan_1">
+     <property name="geometry">
+      <rect>
+       <x>202</x>
+       <y>120</y>
+       <width>40</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #FFFFFF; color: #374151; border: 1px solid #CBD5E1; }
+QPushButton:hover { background-color: #F3F4F6; }</string>
+     </property>
+     <property name="text">
+      <string>1</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_fan_2">
+     <property name="geometry">
+      <rect>
+       <x>248</x>
+       <y>120</y>
+       <width>40</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #FFFFFF; color: #374151; border: 1px solid #CBD5E1; }
+QPushButton:hover { background-color: #F3F4F6; }</string>
+     </property>
+     <property name="text">
+      <string>2</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_fan_3">
+     <property name="geometry">
+      <rect>
+       <x>294</x>
+       <y>120</y>
+       <width>40</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #FFFFFF; color: #374151; border: 1px solid #CBD5E1; }
+QPushButton:hover { background-color: #F3F4F6; }</string>
+     </property>
+     <property name="text">
+      <string>3</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_dev3">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>360</y>
+      <width>348</width>
+      <height>238</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_name_3">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>320</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Thiết bị 3: Máy lạnh</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_img_3">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>56</y>
+       <width>130</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/myimage/images/ac_off.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_status_3">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>44</y>
+       <width>176</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #DC2626;</string>
+     </property>
+     <property name="text">
+      <string>Trạng thái: TẮT</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_on_3">
+     <property name="geometry">
+      <rect>
+       <x>162</x>
+       <y>78</y>
+       <width>78</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #16A34A; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #15803D; }
+QPushButton:pressed { background-color: #166534; }</string>
+     </property>
+     <property name="text">
+      <string>ON</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_off_3">
+     <property name="geometry">
+      <rect>
+       <x>252</x>
+       <y>78</y>
+       <width>78</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #DC2626; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #B91C1C; }
+QPushButton:pressed { background-color: #991B1B; }</string>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_ac_set_temp">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>126</y>
+       <width>176</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>9</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #374151;</string>
+     </property>
+     <property name="text">
+      <string>Nhiệt độ cài đặt: 24°C</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QSlider" name="slider_ac_temp">
+     <property name="geometry">
+      <rect>
+       <x>162</x>
+       <y>156</y>
+       <width>168</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <number>16</number>
+     </property>
+     <property name="maximum">
+      <number>30</number>
+     </property>
+     <property name="value">
+      <number>24</number>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <property name="tickPosition">
+      <enum>QSlider::TicksBelow</enum>
+     </property>
+     <property name="tickInterval">
+      <number>2</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_ac_min">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>182</y>
+       <width>36</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>8</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #6B7280;</string>
+     </property>
+     <property name="text">
+      <string>16°C</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_ac_max">
+     <property name="geometry">
+      <rect>
+       <x>298</x>
+       <y>182</y>
+       <width>36</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>8</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #6B7280;</string>
+     </property>
+     <property name="text">
+      <string>30°C</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_dev4">
+    <property name="geometry">
+     <rect>
+      <x>376</x>
+      <y>360</y>
+      <width>348</width>
+      <height>238</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_name_4">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>320</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Thiết bị 4: Tivi phòng khách</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_img_4">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>56</y>
+       <width>130</width>
+       <height>130</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/myimage/images/tv_off.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_status_4">
+     <property name="geometry">
+      <rect>
+       <x>158</x>
+       <y>70</y>
+       <width>176</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #DC2626;</string>
+     </property>
+     <property name="text">
+      <string>Trạng thái: TẮT</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_on_4">
+     <property name="geometry">
+      <rect>
+       <x>162</x>
+       <y>114</y>
+       <width>78</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #16A34A; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #15803D; }
+QPushButton:pressed { background-color: #166534; }</string>
+     </property>
+     <property name="text">
+      <string>ON</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_off_4">
+     <property name="geometry">
+      <rect>
+       <x>252</x>
+       <y>114</y>
+       <width>78</width>
+       <height>38</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #DC2626; color: #FFFFFF; border: none; }
+QPushButton:hover { background-color: #B91C1C; }
+QPushButton:pressed { background-color: #991B1B; }</string>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_temp">
+    <property name="geometry">
+     <rect>
+      <x>736</x>
+      <y>110</y>
+      <width>368</width>
+      <height>124</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_temp_title">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>340</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Nhiệt độ phòng</string>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="lcd_temp">
+     <property name="geometry">
+      <rect>
+       <x>54</x>
+       <y>44</y>
+       <width>200</width>
+       <height>62</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLCDNumber {
+    background-color: #F9FAFB;
+    color: #111827;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+}</string>
+     </property>
+     <property name="digitCount">
+      <number>4</number>
+     </property>
+     <property name="segmentStyle">
+      <enum>QLCDNumber::Flat</enum>
+     </property>
+     <property name="value" stdset="0">
+      <double>31.000000000000000</double>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lbl_temp_unit">
+     <property name="geometry">
+      <rect>
+       <x>262</x>
+       <y>50</y>
+       <width>56</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>20</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #111827;</string>
+     </property>
+     <property name="text">
+      <string>°C</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_chart">
+    <property name="geometry">
+     <rect>
+      <x>736</x>
+      <y>246</y>
+      <width>368</width>
+      <height>352</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_chart_title">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>340</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Đồ thị nhiệt độ (°C)</string>
+     </property>
+    </widget>
+    <widget class="QWidget" name="widget_chart" native="true">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>38</y>
+       <width>348</width>
+       <height>304</height>
+      </rect>
+     </property>
+     <layout class="QVBoxLayout" name="layout_chart">
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+     </layout>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="frame_footer">
+    <property name="geometry">
+     <rect>
+      <x>16</x>
+      <y>610</y>
+      <width>1088</width>
+      <height>46</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <widget class="QLabel" name="lbl_summary">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>10</y>
+       <width>400</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>10</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #1F2937;</string>
+     </property>
+     <property name="text">
+      <string>Tổng trạng thái: Đang bật 0 / 4 thiết bị</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_all_on">
+     <property name="geometry">
+      <rect>
+       <x>820</x>
+       <y>7</y>
+       <width>120</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #FFFFFF; color: #1F2937; border: 1px solid #9CA3AF; }
+QPushButton:hover { background-color: #F3F4F6; }</string>
+     </property>
+     <property name="text">
+      <string>BẬT TẤT CẢ</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_all_off">
+     <property name="geometry">
+      <rect>
+       <x>952</x>
+       <y>7</y>
+       <width>120</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton { background-color: #FFFFFF; color: #1F2937; border: 1px solid #9CA3AF; }
+QPushButton:hover { background-color: #F3F4F6; }</string>
+     </property>
+     <property name="text">
+      <string>TẮT TẤT CẢ</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="image.qrc"/>
+ </resources>
+ <connections/>
+</ui>
